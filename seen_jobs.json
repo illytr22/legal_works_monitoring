@@ -200,6 +200,14 @@
    "ts": 1797850437.533118,
    "url": "https://www.cv.lt/teises-taikymo-strateginiu-prekiu-ir-sankciju-grupes-patarejas-karjeros-valstybes-tarnautojas-vilnius-lietuvos-respublikos-ekonomikos-ir-inovaciju-ministerija-428809914"
   },
+  "CV.lt:428809920": {
+   "company": "Kazlų Rūdos savivaldybės administracija",
+   "languages": [],
+   "notified": false,
+   "title": "Teisės ir viešųjų pirkimų skyriaus patarėjas (Vietoj laikinai nesančio darbuotojo)",
+   "ts": 1797882940.755798,
+   "url": "https://www.cv.lt/teises-ir-viesuju-pirkimu-skyriaus-patarejas-vietoj-laikinai-nesancio-darbuotojo-kazlu-ruda-kazlu-rudos-savivaldybes-administracija-428809920"
+  },
   "CVbankas:12486047": {
    "company": "Vilniaus miesto 2-asis notarų biuras",
    "languages": [],
@@ -996,6 +1004,16 @@
    "ts": 1797850437.533118,
    "url": "https://www.linkedin.com/jobs/view/4503089280/"
   },
+  "LinkedIn:4503105262": {
+   "company": "Nordwealth Family Office",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Investment Administration and Compliance Associate",
+   "ts": 1797882940.755798,
+   "url": "https://www.linkedin.com/jobs/view/4503105262/"
+  },
   "LinkedIn:4503479540": {
    "company": "Danske Bank",
    "languages": [
@@ -1005,6 +1023,16 @@
    "title": "Legal Counsel (Employment Law) | HR Legal Lithuania",
    "ts": 1797850437.533118,
    "url": "https://www.linkedin.com/jobs/view/4503479540/"
+  },
+  "LinkedIn:4503665950": {
+   "company": "Western Union",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Italian speaking Senior Specialist, Anti Money Laundering Compliance (Consumer Monitoring and Investigation)",
+   "ts": 1797882940.755798,
+   "url": "https://www.linkedin.com/jobs/view/4503665950/"
   },
   "LinkedIn:4503743442": {
    "company": "Convera",
@@ -1023,6 +1051,16 @@
    "title": "Įmonių grupės teisininkas (-ė)",
    "ts": 1797850437.533118,
    "url": "https://www.linkedin.com/jobs/view/4504521313/"
+  },
+  "LinkedIn:4504576844": {
+   "company": "International Payment Union",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Chief Compliance Officer",
+   "ts": 1797882940.755798,
+   "url": "https://www.linkedin.com/jobs/view/4504576844/"
   }
  }
 }
