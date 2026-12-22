@@ -746,6 +746,24 @@
    "ts": 1797850437.533118,
    "url": "https://www.cvbankas.lt/senior-lawyer-vilniuje/1-14202522"
   },
+  "CVbankas:14203280": {
+   "company": "UAB „Gevalda“",
+   "languages": [],
+   "notified": false,
+   "title": "Jaunesnysis (-ioji) teisininkas (-ė)",
+   "ts": 1797956067.0238643,
+   "url": "https://www.cvbankas.lt/jaunesnysis-ioji-teisininkas-e-vilniuje/1-14203280"
+  },
+  "CVbankas:14203394": {
+   "company": "AS Inbank filialas",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Compliance Manager",
+   "ts": 1797956067.0238643,
+   "url": "https://www.cvbankas.lt/compliance-manager-vilniuje/1-14203394"
+  },
   "CVonline:1667377": {
    "company": "Alliance for Recruitment, UAB",
    "languages": [
@@ -905,6 +923,16 @@
    "title": "Regulatory Counsel (Growth)",
    "ts": 1797850437.533118,
    "url": "https://www.linkedin.com/jobs/view/4487355024/"
+  },
+  "LinkedIn:4492247075": {
+   "company": "Artea",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Data Governance & Regulatory Reporting Lead",
+   "ts": 1797956067.0238643,
+   "url": "https://www.linkedin.com/jobs/view/4492247075/"
   },
   "LinkedIn:4493949187": {
    "company": "Alter Domus",
@@ -1151,6 +1179,16 @@
    "title": "KYC/AML Governance Senior Officer",
    "ts": 1797904794.7845323,
    "url": "https://www.linkedin.com/jobs/view/4505111328/"
+  },
+  "LinkedIn:4505408009": {
+   "company": "Lietuvos centrinė kredito unija / Lithuanian Central Credit Union",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Vyr. teisininkas (-ė)",
+   "ts": 1797956067.0238643,
+   "url": "https://www.linkedin.com/jobs/view/4505408009/"
   }
  }
 }
