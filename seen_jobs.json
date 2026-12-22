@@ -46,6 +46,16 @@
    "ts": 1797850437.533118,
    "url": "https://www.cv.lt/bendruju-reikalu-skyriaus-vyriausiasis-specialistas-teisininkas-karjeros-valstybes-tarnautojas-plunge-zemaitijos-nacionalinio-parko-direkcija-428809263"
   },
+  "CV.lt:428809329": {
+   "company": "adtech lt, UAB",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Senior Lawyer",
+   "ts": 1797928843.7932088,
+   "url": "https://www.cv.lt/senior-lawyer-vilnius-adtech-lt-uab-428809329"
+  },
   "CV.lt:428809361": {
    "company": "Citco Mercator, UAB",
    "languages": [
@@ -93,6 +103,16 @@
    "title": "Compliance & Fraud Operations Specialist",
    "ts": 1797850437.533118,
    "url": "https://www.cv.lt/compliance-fraud-operations-specialist-kaunas-hostinger-uab-428809658"
+  },
+  "CV.lt:428809715": {
+   "company": "Vinted, UAB",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Director of Engineering, Payments (AML & Fraud)",
+   "ts": 1797928843.7932088,
+   "url": "https://www.cv.lt/director-of-engineering-payments-aml-fraud-vilnius-vinted-uab-428809715"
   },
   "CV.lt:428809785": {
    "company": "Danske Bank A/S Lietuvos filialas",
@@ -208,6 +228,26 @@
    "ts": 1797882940.755798,
    "url": "https://www.cv.lt/teises-ir-viesuju-pirkimu-skyriaus-patarejas-vietoj-laikinai-nesancio-darbuotojo-kazlu-ruda-kazlu-rudos-savivaldybes-administracija-428809920"
   },
+  "CV.lt:428809931": {
+   "company": "Western Union Processing Lithuania",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Italian speaking Senior Specialist, Anti Money Laundering Compliance (Consumer Monitoring and Investigation)",
+   "ts": 1797928843.7932088,
+   "url": "https://www.cv.lt/italian-speaking-senior-specialist-anti-money-laundering-compliance-consumer-monitoring-and-investigation-vilnius-western-union-processing-lithuania-428809931"
+  },
+  "CV.lt:428809953": {
+   "company": "Western Union Processing Lithuania",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Romanian speaking Senior Specialist, Anti Money Laundering Compliance (Consumer Monitoring and Investigation)",
+   "ts": 1797928843.7932088,
+   "url": "https://www.cv.lt/romanian-speaking-senior-specialist-anti-money-laundering-compliance-consumer-monitoring-and-investigation-vilnius-western-union-processing-lithuania-428809953"
+  },
   "CVbankas:12486047": {
    "company": "Vilniaus miesto 2-asis notarų biuras",
    "languages": [],
@@ -225,6 +265,16 @@
    "title": "Legal Officer - Corporate Secretarial",
    "ts": 1797850437.533118,
    "url": "https://www.cvbankas.lt/legal-officer-corporate-secretarial-vilniuje/1-12886767"
+  },
+  "CVbankas:13173016": {
+   "company": "Lietuvos energetikos institutas",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Teisininkas (-ė)",
+   "ts": 1797928843.7932088,
+   "url": "https://www.cvbankas.lt/teisininkas-e-kaune/1-13173016"
   },
   "CVbankas:13763821": {
    "company": "UAB „Guidehouse Lithuania“",
