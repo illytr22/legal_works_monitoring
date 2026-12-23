@@ -782,6 +782,16 @@
    "ts": 1797956067.0238643,
    "url": "https://www.cvbankas.lt/jaunesnysis-ioji-teisininkas-e-vilniuje/1-14203280"
   },
+  "CVbankas:14203362": {
+   "company": "Fincause, UAB",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Head of Risk & Compliance",
+   "ts": 1798039934.4923306,
+   "url": "https://www.cvbankas.lt/head-of-risk-compliance-vilniuje/1-14203362"
+  },
   "CVbankas:14203394": {
    "company": "AS Inbank filialas",
    "languages": [
@@ -791,6 +801,16 @@
    "title": "Compliance Manager",
    "ts": 1797956067.0238643,
    "url": "https://www.cvbankas.lt/compliance-manager-vilniuje/1-14203394"
+  },
+  "CVbankas:14203658": {
+   "company": "UAB „Metso Global Business Services“",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Compliance Specialist",
+   "ts": 1798039934.4923306,
+   "url": "https://www.cvbankas.lt/compliance-specialist-vilniuje/1-14203658"
   },
   "CVonline:1667377": {
    "company": "Alliance for Recruitment, UAB",
@@ -961,6 +981,16 @@
    "title": "Senior Risk Management & Compliance Consultant",
    "ts": 1797975098.494528,
    "url": "https://www.linkedin.com/jobs/view/4487674301/"
+  },
+  "LinkedIn:4489641844": {
+   "company": "Alter Domus",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Legal Officer",
+   "ts": 1798039934.4923306,
+   "url": "https://www.linkedin.com/jobs/view/4489641844/"
   },
   "LinkedIn:4492247075": {
    "company": "Artea",
@@ -1160,6 +1190,26 @@
    "ts": 1797975098.494528,
    "url": "https://www.linkedin.com/jobs/view/4503528196/"
   },
+  "LinkedIn:4503595355": {
+   "company": "Bondea",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "Compliance Officer / MLRO",
+   "ts": 1798039934.4923306,
+   "url": "https://www.linkedin.com/jobs/view/4503595355/"
+  },
+  "LinkedIn:4503595822": {
+   "company": "Thermo Fisher Scientific",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "Regulatory Compliance Specialist",
+   "ts": 1798039934.4923306,
+   "url": "https://www.linkedin.com/jobs/view/4503595822/"
+  },
   "LinkedIn:4503665950": {
    "company": "Western Union",
    "languages": [
@@ -1237,6 +1287,26 @@
    "title": "Vyr. teisininkas (-ė)",
    "ts": 1797956067.0238643,
    "url": "https://www.linkedin.com/jobs/view/4505408009/"
+  },
+  "LinkedIn:4505931671": {
+   "company": "ACCA Careers",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "KYC/AML Governance Senior Officer",
+   "ts": 1798039934.4923306,
+   "url": "https://www.linkedin.com/jobs/view/4505931671/"
+  },
+  "LinkedIn:4505939261": {
+   "company": "ACCA Careers",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "AML/KYC Ongoing Due Diligence Officer",
+   "ts": 1798039934.4923306,
+   "url": "https://www.linkedin.com/jobs/view/4505939261/"
   }
  }
 }
