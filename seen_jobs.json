@@ -286,6 +286,16 @@
    "ts": 1798183533.2729354,
    "url": "https://www.cv.lt/teisininkas-e-vilnius-ergo-life-insurance-se-428810105"
   },
+  "CV.lt:428810137": {
+   "company": "Alter Domus Lithuania, UAB",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "AML/KYC Senior Officer",
+   "ts": 1798266884.5731196,
+   "url": "https://www.cv.lt/amlkyc-senior-officer-vilnius-alter-domus-lithuania-uab-428810137"
+  },
   "CVbankas:12486047": {
    "company": "Vilniaus miesto 2-asis notarų biuras",
    "languages": [],
@@ -831,6 +841,16 @@
    "title": "Lawyer",
    "ts": 1798059254.7219918,
    "url": "https://www.cvbankas.lt/lawyer-vilniuje/1-14203748"
+  },
+  "CVbankas:14203786": {
+   "company": "Įmonės pavadinimas paslėptas",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Teisininkas (-ė)",
+   "ts": 1798266884.5731196,
+   "url": "https://www.cvbankas.lt/teisininkas-e-kaune/1-14203786"
   },
   "CVonline:1667377": {
    "company": "Alliance for Recruitment, UAB",
