@@ -984,6 +984,26 @@
    "ts": 1797850437.533118,
    "url": "https://www.cvonline.lt/en/vacancy/1691639"
   },
+  "CVonline:1694392": {
+   "company": "EY",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Senior Risk Management & Compliance Consultant",
+   "ts": 1798309874.4097703,
+   "url": "https://www.cvonline.lt/en/vacancy/1694392"
+  },
+  "CVonline:1694394": {
+   "company": "EY",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "Risk Management & Compliance Consultant",
+   "ts": 1798309874.4097703,
+   "url": "https://www.cvonline.lt/en/vacancy/1694394"
+  },
   "LinkedIn:4473700455": {
    "company": "Alter Domus",
    "languages": [
@@ -1091,6 +1111,36 @@
    "title": "Senior Manager, Regulatory Compliance & Deputy MLRO (Lithuania)",
    "ts": 1797850437.533118,
    "url": "https://www.linkedin.com/jobs/view/4495814512/"
+  },
+  "LinkedIn:4496118794": {
+   "company": "Airwallex",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "Senior Associate, Regulatory Reporting Operations",
+   "ts": 1798309874.4097703,
+   "url": "https://www.linkedin.com/jobs/view/4496118794/"
+  },
+  "LinkedIn:4497556290": {
+   "company": "Western Union",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "German speaking Senior Specialist, Anti Money Laundering Compliance (Consumer Monitoring and Investigation)",
+   "ts": 1798309874.4097703,
+   "url": "https://www.linkedin.com/jobs/view/4497556290/"
+  },
+  "LinkedIn:4498569199": {
+   "company": "European Investment Bank (EIB)",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Associate Lawyer - Contracts and Mandates - based in Luxembourg",
+   "ts": 1798309874.4097703,
+   "url": "https://www.linkedin.com/jobs/view/4498569199/"
   },
   "LinkedIn:4498862542": {
    "company": "Robinhood",
