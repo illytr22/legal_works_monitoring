@@ -306,6 +306,14 @@
    "ts": 1798428103.0777617,
    "url": "https://www.cv.lt/aml-specialist-advisor-in-customer-welcoming-global-bc-lt-vilnius-danske-bank-as-lietuvos-filialas-428810172"
   },
+  "CV.lt:428810184": {
+   "company": "Finansinių nusikaltimų tyrimo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos",
+   "languages": [],
+   "notified": false,
+   "title": "Sankcijų skyriaus Teisės specialistas",
+   "ts": 1798459692.7161815,
+   "url": "https://www.cv.lt/sankciju-skyriaus-teises-specialistas-vilnius-finansiniu-nusikaltimu-tyrimo-tarnyba-prie-lietuvos-respublikos-vidaus-reikalu-ministerijos-428810184"
+  },
   "CVbankas:12486047": {
    "company": "Vilniaus miesto 2-asis notarų biuras",
    "languages": [],
@@ -862,6 +870,14 @@
    "ts": 1798266884.5731196,
    "url": "https://www.cvbankas.lt/teisininkas-e-kaune/1-14203786"
   },
+  "CVbankas:14203930": {
+   "company": "UAB „Transfera“",
+   "languages": [],
+   "notified": false,
+   "title": "Teisininkas (-ė)",
+   "ts": 1798459692.7161815,
+   "url": "https://www.cvbankas.lt/teisininkas-e-panevezyje/1-14203930"
+  },
   "CVonline:1667377": {
    "company": "Alliance for Recruitment, UAB",
    "languages": [
@@ -1013,6 +1029,16 @@
    "title": "Risk Management & Compliance Consultant",
    "ts": 1798309874.4097703,
    "url": "https://www.cvonline.lt/en/vacancy/1694394"
+  },
+  "CVonline:1694501": {
+   "company": "SLOV services UAB",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "Legal AI and Automation Engineer",
+   "ts": 1798459692.7161815,
+   "url": "https://www.cvonline.lt/en/vacancy/1694501"
   },
   "LinkedIn:4473700455": {
    "company": "Alter Domus",
@@ -1437,6 +1463,16 @@
    "title": "Vyr. teisininkas (-ė)",
    "ts": 1797956067.0238643,
    "url": "https://www.linkedin.com/jobs/view/4505408009/"
+  },
+  "LinkedIn:4505581204": {
+   "company": "Metso",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Compliance Specialist",
+   "ts": 1798459692.7161815,
+   "url": "https://www.linkedin.com/jobs/view/4505581204/"
   },
   "LinkedIn:4505931671": {
    "company": "ACCA Careers",
