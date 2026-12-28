@@ -314,6 +314,14 @@
    "ts": 1798459692.7161815,
    "url": "https://www.cv.lt/sankciju-skyriaus-teises-specialistas-vilnius-finansiniu-nusikaltimu-tyrimo-tarnyba-prie-lietuvos-respublikos-vidaus-reikalu-ministerijos-428810184"
   },
+  "CV.lt:428810196": {
+   "company": "Lietuvos Respublikos valstybinė darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos",
+   "languages": [],
+   "notified": false,
+   "title": "Darbo teisės skyriaus teisininkas",
+   "ts": 1798496877.3395061,
+   "url": "https://www.cv.lt/darbo-teises-skyriaus-teisininkas-vilnius-lietuvos-respublikos-valstybine-darbo-inspekcija-prie-socialines-apsaugos-ir-darbo-ministerijos-428810196"
+  },
   "CVbankas:12486047": {
    "company": "Vilniaus miesto 2-asis notarų biuras",
    "languages": [],
@@ -877,6 +885,24 @@
    "title": "Teisininkas (-ė)",
    "ts": 1798459692.7161815,
    "url": "https://www.cvbankas.lt/teisininkas-e-panevezyje/1-14203930"
+  },
+  "CVbankas:14204184": {
+   "company": "UAB „Kauno autobusai“",
+   "languages": [],
+   "notified": false,
+   "title": "Teisininkas (-ė)",
+   "ts": 1798496877.3395061,
+   "url": "https://www.cvbankas.lt/teisininkas-e-kaune/1-14204184"
+  },
+  "CVbankas:14204230": {
+   "company": "UADBB „GrECo Lietuva“",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "CMR ir krovinių žalų specialistas (-ė) / Teisininkas (-ė) (Kaunas, Vilnius)",
+   "ts": 1798496877.3395061,
+   "url": "https://www.cvbankas.lt/cmr-ir-kroviniu-zalu-specialistas-e-teisininkas-e-kaunas-vilnius-kaune/1-14204230"
   },
   "CVonline:1667377": {
    "company": "Alliance for Recruitment, UAB",
