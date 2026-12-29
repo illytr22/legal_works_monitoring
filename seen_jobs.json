@@ -904,6 +904,26 @@
    "ts": 1798496877.3395061,
    "url": "https://www.cvbankas.lt/cmr-ir-kroviniu-zalu-specialistas-e-teisininkas-e-kaunas-vilnius-kaune/1-14204230"
   },
+  "CVbankas:14204456": {
+   "company": "AB Artea bankas",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Engineering Manager (AML & Fraud Platform)",
+   "ts": 1798549043.4148269,
+   "url": "https://www.cvbankas.lt/engineering-manager-aml-fraud-platform-vilniuje/1-14204456"
+  },
+  "CVbankas:14204528": {
+   "company": "AB „LIETUVOS DRAUDIMAS“",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Jaunesnysis (-ioji) teisininkas (-ė) Žalų išieškojimo grupėje",
+   "ts": 1798549043.4148269,
+   "url": "https://www.cvbankas.lt/jaunesnysis-ioji-teisininkas-e-zalu-isieskojimo-grupeje-vilniuje/1-14204528"
+  },
   "CVonline:1667377": {
    "company": "Alliance for Recruitment, UAB",
    "languages": [
@@ -1224,6 +1244,16 @@
    "ts": 1798292826.81075,
    "url": "https://www.linkedin.com/jobs/view/4498862542/"
   },
+  "LinkedIn:4499440963": {
+   "company": "Alter Domus",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "AML/KYC Ongoing Due Diligence Officer",
+   "ts": 1798549043.4148269,
+   "url": "https://www.linkedin.com/jobs/view/4499440963/"
+  },
   "LinkedIn:4499971817": {
    "company": "The Citco Group Limited",
    "languages": [
@@ -1401,6 +1431,16 @@
    "title": "Regulatory Compliance Specialist",
    "ts": 1798039934.4923306,
    "url": "https://www.linkedin.com/jobs/view/4503595822/"
+  },
+  "LinkedIn:4503662596": {
+   "company": "TEGOS Legal",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "Legal AI Engineer pozicija",
+   "ts": 1798549043.4148269,
+   "url": "https://www.linkedin.com/jobs/view/4503662596/"
   },
   "LinkedIn:4503665950": {
    "company": "Western Union",
