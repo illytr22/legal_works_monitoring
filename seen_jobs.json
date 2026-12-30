@@ -322,6 +322,44 @@
    "ts": 1798496877.3395061,
    "url": "https://www.cv.lt/darbo-teises-skyriaus-teisininkas-vilnius-lietuvos-respublikos-valstybine-darbo-inspekcija-prie-socialines-apsaugos-ir-darbo-ministerijos-428810196"
   },
+  "CV.lt:428810278": {
+   "company": "Revolut Ltd filialas",
+   "languages": [
+    "English (title)"
+   ],
+   "notified": true,
+   "title": "Regulatory Counsel",
+   "ts": 1798620345.8187125,
+   "url": "https://www.cv.lt/regulatory-counsel-vilnius-revolut-ltd-filialas-428810278"
+  },
+  "CV.lt:428810303": {
+   "company": "Vinted, UAB",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Senior Product Manager, Vinted Pay, KYC/AML",
+   "ts": 1798620345.8187125,
+   "url": "https://www.cv.lt/senior-product-manager-vinted-pay-kycaml-kaunas-vinted-uab-428810303"
+  },
+  "CV.lt:428810307": {
+   "company": "Artea bankas, AB",
+   "languages": [
+    "English"
+   ],
+   "notified": true,
+   "title": "Engineering Manager (AML & Fraud Platform)",
+   "ts": 1798620345.8187125,
+   "url": "https://www.cv.lt/engineering-manager-aml-fraud-platform-vilnius-artea-bankas-ab-428810307"
+  },
+  "CV.lt:428810318": {
+   "company": "Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos",
+   "languages": [],
+   "notified": false,
+   "title": "Teisės skyriaus Vyriausiasis specialistas (karjeros valstybės tarnautojas)",
+   "ts": 1798620345.8187125,
+   "url": "https://www.cv.lt/teises-skyriaus-vyriausiasis-specialistas-karjeros-valstybes-tarnautojas-varena-valstybes-sienos-apsaugos-tarnyba-prie-lietuvos-respublikos-vidaus-reikalu-ministerijos-428810318"
+  },
   "CVbankas:12486047": {
    "company": "Vilniaus miesto 2-asis notarų biuras",
    "languages": [],
